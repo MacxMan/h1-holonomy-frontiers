@@ -1,7 +1,7 @@
 {
   "name": "h1-holonomy-frontiers",
   "version": "1.0.0",
-  "description": "Zero-dependency referee-audited discovery suite for the complete H1-Holonomy Ladder (Rung 2 Escalation, Frontiers 1-5 static gauge/non-Hermitian collisions, and Frontier 6 spacetime/minimax outer wall).",
+  "description": "Zero-dependency referee-audited discovery suite for the H1-Holonomy Ladder (Rung 2, Frontiers 1-6) and three Headline Arenas (3-SAT hardness cliff, QEC coherent SU(2) drift, and systemic power-grid & interbank cascades).",
   "type": "module",
   "author": "macxman",
   "license": "MIT",
@@ -19,8 +19,10 @@
     "yang-mills",
     "floquet",
     "frustration",
-    "topological-insulators",
-    "adversarial-minimax",
+    "quantum-error-correction",
+    "sat-solver",
+    "systemic-risk",
+    "power-grid-cascades",
     "reproducible-research"
   ],
   "scripts": {
@@ -35,6 +37,7 @@
     "frontier5": "node src/frontier5_frustrated_su2_holonomy.mjs --mode=referee",
     "frontier6": "node src/frontier6_outer_wall_spacetime_holonomy.mjs --mode=referee",
     "headline1": "node src/headline1_p_vs_np_sat_holonomy.mjs --mode=referee",
-    "headline2": "node src/headline2_qec_coherent_su2_holonomy.mjs --mode=referee"
+    "headline2": "node src/headline2_qec_coherent_su2_holonomy.mjs --mode=referee",
+    "headline3": "node src/headline3_systemic_cascade_holonomy.mjs --mode=referee"
   }
 }

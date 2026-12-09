@@ -2,12 +2,12 @@
   "author": "macxman",
   "nodeVersion": "v22.23.5",
   "frontierMode": "referee",
-  "verifiedAtUtc": "2026-12-09T19:19:56.633Z",
-  "totalCampaigns": 9,
-  "passedCampaigns": 9,
+  "verifiedAtUtc": "2026-12-09T19:45:03.648Z",
+  "totalCampaigns": 10,
+  "passedCampaigns": 10,
   "frontierConfigHash": "270064051d107614",
   "frontierHashConsistent": true,
-  "totalElapsedSec": 38.74,
+  "totalElapsedSec": 42.7,
   "allPassed": true,
   "campaigns": [
     {
@@ -20,7 +20,7 @@
       "configHash": null,
       "minAblationDrop": 0.0724,
       "controlsChecked": true,
-      "elapsedSec": 38.74
+      "elapsedSec": 42.7
     },
     {
       "id": "frontier1",
@@ -32,7 +32,7 @@
       "configHash": "270064051d107614",
       "minAblationDrop": 0.1001,
       "controlsChecked": true,
-      "elapsedSec": 15.97
+      "elapsedSec": 18.48
     },
     {
       "id": "frontier2",
@@ -44,7 +44,7 @@
       "configHash": "270064051d107614",
       "minAblationDrop": 0.2331,
       "controlsChecked": true,
-      "elapsedSec": 15.82
+      "elapsedSec": 18.68
     },
     {
       "id": "frontier3",
@@ -56,7 +56,7 @@
       "configHash": "270064051d107614",
       "minAblationDrop": 0.1015,
       "controlsChecked": true,
-      "elapsedSec": 15.05
+      "elapsedSec": 18.07
     },
     {
       "id": "frontier4",
@@ -68,7 +68,7 @@
       "configHash": "270064051d107614",
       "minAblationDrop": 0.2792,
       "controlsChecked": true,
-      "elapsedSec": 13.89
+      "elapsedSec": 15.86
     },
     {
       "id": "frontier5",
@@ -80,7 +80,7 @@
       "configHash": "270064051d107614",
       "minAblationDrop": 0.0809,
       "controlsChecked": true,
-      "elapsedSec": 15.01
+      "elapsedSec": 17.03
     },
     {
       "id": "frontier6",
@@ -92,7 +92,7 @@
       "configHash": "270064051d107614",
       "minAblationDrop": 0.1282,
       "controlsChecked": true,
-      "elapsedSec": 13.59
+      "elapsedSec": 15.52
     },
     {
       "id": "headline1",
@@ -104,7 +104,7 @@
       "configHash": "270064051d107614",
       "minAblationDrop": 0.2054,
       "controlsChecked": true,
-      "elapsedSec": 17.06
+      "elapsedSec": 19.73
     },
     {
       "id": "headline2",
@@ -116,7 +116,19 @@
       "configHash": "270064051d107614",
       "minAblationDrop": 0.1834,
       "controlsChecked": true,
-      "elapsedSec": 6.58
+      "elapsedSec": 6.92
+    },
+    {
+      "id": "headline3",
+      "label": "Headline 3: Systemic Cascades (Power Grids & Interbank Clearing)",
+      "script": "src/headline3_systemic_cascade_holonomy.mjs",
+      "mode": "referee",
+      "passed": true,
+      "verdict": "PROMOTED_TRACK_1",
+      "configHash": "270064051d107614",
+      "minAblationDrop": 0.2904,
+      "controlsChecked": true,
+      "elapsedSec": 18.35
     }
   ]
 }

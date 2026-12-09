@@ -1,7 +1,7 @@
 # Frontier Sandbox Research Log (H1-Holonomy Ladder Extensions)
 
 **Author:** `macxman`  
-**Engine:** `src/sandbox_harness.mjs` (Zero-Dependency Tunable Two-Track Discovery Engine, Anti-Gaming Floor + SHA-256 Frozen Config Receipts)  
+**Engine:** `sandbox_engine/sandbox_harness.mjs` (Zero-Dependency Tunable Two-Track Discovery Engine, Anti-Gaming Floor + SHA-256 Frozen Config Receipts)  
 **Status:** Nine live sandbox campaigns adjudicated and archived (`Rung 2 Escalation`, `Frontiers 1–6`, `Headline Arena 1: P vs NP SAT Cliff`, `Headline Arena 2: QEC Coherent SU(2) Drift`).
 
 ---
@@ -10,22 +10,22 @@
 
 | Campaign | Collision / Rung | Mode & Config Hash | Domains Passed (`K`) | Winning Invariant (Zero-Lookahead) | Min Ablation Drop | Verdict | Script |
 | :--- | :--- | :--- | :---: | :--- | :---: | :--- | :--- |
-| **Rung 2 Proof** | `RUNG_2_Z2_SIGNED_FRUSTRATION` | `standard` | `2 / 2` | `O(N)` 18-step Sparse-CG Maloney–Lemaître Non-Affine Shear Modulus + Signed `Z2` Bootstrap Web | `0.0724` | `PROMOTED_TRACK_1` | `src/prove_rung2_eshelby.mjs` |
-| **Frontier 1** | `RUNG_1x2_NONRECIPROCAL_FRUSTRATION` | `referee` (`270064051d107614`) | `2 / 2` | Non-Normal Commutator `[J, J^T] = -2[S, K]` & Signed Directed Fusion | `0.1001` | `PROMOTED_TRACK_1` | `src/frontier1_nonreciprocal_frustration.mjs` |
-| **Frontier 2** | `RUNG_1x3_NONHERMITIAN_U1_HOLONOMY` | `referee` (`270064051d107614`) | `2 / 2` | Double-Commutator Gauge-Dissipation Chiral Flow `J_{ij} = Im((-1/2[H1,[H1,H2]])_{ij} H1_{ji})` | `0.2331` | `PROMOTED_TRACK_1` | `src/frontier2_nonhermitian_u1_holonomy.mjs` |
-| **Frontier 3** | `RUNG_1x4_NONHERMITIAN_SU2_HOLONOMY` | `referee` (`270064051d107614`) | `2 / 2` | Yang-Mills Parallel-Transported Pauli Double-Commutator Flow `Im Tr_2(sigma_a P_{0<-i} D_{ij} H1_{ji} P_{0<-i}^\dagger)` | `0.1015` | `PROMOTED_TRACK_1` | `src/frontier3_nonhermitian_su2_holonomy.mjs` |
-| **Frontier 4** | `RUNG_2x3_FRUSTRATED_U1_HOLONOMY` | `referee` (`270064051d107614`) | `2 / 2` | Orthogonal Hermitian Quadrature Pair: Real Frustration `1 - Tr(K^3)/Tr(abs(K)^3)` & Velocity-Commutator Chirality `(1/12i) Tr(K [[X,K],[Y,K]])` | `0.2792` | `PROMOTED_TRACK_1` | `src/frontier4_frustrated_u1_holonomy.mjs` |
-| **Frontier 5** | `RUNG_2x4_FRUSTRATED_SU2_HOLONOMY` | `referee` (`270064051d107614`) | `2 / 2` | Non-Abelian Hermitian Quadrature Pair: Real `SU(2)` Frustration `1 - Tr(K^3)/Tr(abs(K)^3)` & Yang-Mills Pauli Velocity-Commutator `(1/24) sum Im Tr_2(sigma_a P_{0<-i}(K[[X,K],[Y,K]])_{ii}P_{0<-i}^\dagger)` | `0.0809` | `PROMOTED_TRACK_1` | `src/frontier5_frustrated_su2_holonomy.mjs` |
-| **Frontier 6** | `OUTER_WALL_SPACETIME_HOLONOMY` | `referee` (`270064051d107614`) | `2 / 2` | Spacetime Pairwise Commutator `mean_k norm_F([A_{k+1}, A_k])` & Stroboscopic Gauge-Invariant Cyclic Loop Commutator `M_cyc = sum_k [H_{(k+1) mod M}, H_k]` | `0.1282` | `PROMOTED_TRACK_1` | `src/frontier6_outer_wall_spacetime_holonomy.mjs` |
-| **Headline 1** | `P_VS_NP_SAT_HOLONOMY_CLIFF` | `referee` (`270064051d107614`) | `2 / 2` | `Z2` Parallel-Transported `O(nnz)` Hypergraph Cavity Holonomy (`0.00e+0` exact local `Z2` gauge invariance) | `0.2054` | `PROMOTED_TRACK_1` | `src/headline1_p_vs_np_sat_holonomy.mjs` |
-| **Headline 2** | `QEC_COHERENT_SU2_HOLONOMY` | `referee` (`270064051d107614`) | `2 / 2` | Dual-Syndrome `(sZ, sX)` Coherent Non-Abelian `SU(2)` Logical Holonomy (`0.00e+0` exact stabilizer gauge invariance) | `0.1834` | `PROMOTED_TRACK_1` | `src/headline2_qec_coherent_su2_holonomy.mjs` |
+| **Rung 2 Proof** | `RUNG_2_Z2_SIGNED_FRUSTRATION` | `standard` | `2 / 2` | `O(N)` 18-step Sparse-CG Maloney–Lemaître Non-Affine Shear Modulus + Signed `Z2` Bootstrap Web | `0.0724` | `PROMOTED_TRACK_1` | `sandbox_engine/prove_rung2_eshelby.mjs` |
+| **Frontier 1** | `RUNG_1x2_NONRECIPROCAL_FRUSTRATION` | `referee` (`270064051d107614`) | `2 / 2` | Non-Normal Commutator `[J, J^T] = -2[S, K]` & Signed Directed Fusion | `0.1001` | `PROMOTED_TRACK_1` | `sandbox_engine/frontier1_nonreciprocal_frustration.mjs` |
+| **Frontier 2** | `RUNG_1x3_NONHERMITIAN_U1_HOLONOMY` | `referee` (`270064051d107614`) | `2 / 2` | Double-Commutator Gauge-Dissipation Chiral Flow `J_{ij} = Im((-1/2[H1,[H1,H2]])_{ij} H1_{ji})` | `0.2331` | `PROMOTED_TRACK_1` | `sandbox_engine/frontier2_nonhermitian_u1_holonomy.mjs` |
+| **Frontier 3** | `RUNG_1x4_NONHERMITIAN_SU2_HOLONOMY` | `referee` (`270064051d107614`) | `2 / 2` | Yang-Mills Parallel-Transported Pauli Double-Commutator Flow `Im Tr_2(sigma_a P_{0<-i} D_{ij} H1_{ji} P_{0<-i}^\dagger)` | `0.1015` | `PROMOTED_TRACK_1` | `sandbox_engine/frontier3_nonhermitian_su2_holonomy.mjs` |
+| **Frontier 4** | `RUNG_2x3_FRUSTRATED_U1_HOLONOMY` | `referee` (`270064051d107614`) | `2 / 2` | Orthogonal Hermitian Quadrature Pair: Real Frustration `1 - Tr(K^3)/Tr(abs(K)^3)` & Velocity-Commutator Chirality `(1/12i) Tr(K [[X,K],[Y,K]])` | `0.2792` | `PROMOTED_TRACK_1` | `sandbox_engine/frontier4_frustrated_u1_holonomy.mjs` |
+| **Frontier 5** | `RUNG_2x4_FRUSTRATED_SU2_HOLONOMY` | `referee` (`270064051d107614`) | `2 / 2` | Non-Abelian Hermitian Quadrature Pair: Real `SU(2)` Frustration `1 - Tr(K^3)/Tr(abs(K)^3)` & Yang-Mills Pauli Velocity-Commutator `(1/24) sum Im Tr_2(sigma_a P_{0<-i}(K[[X,K],[Y,K]])_{ii}P_{0<-i}^\dagger)` | `0.0809` | `PROMOTED_TRACK_1` | `sandbox_engine/frontier5_frustrated_su2_holonomy.mjs` |
+| **Frontier 6** | `OUTER_WALL_SPACETIME_HOLONOMY` | `referee` (`270064051d107614`) | `2 / 2` | Spacetime Pairwise Commutator `mean_k norm_F([A_{k+1}, A_k])` & Stroboscopic Gauge-Invariant Cyclic Loop Commutator `M_cyc = sum_k [H_{(k+1) mod M}, H_k]` | `0.1282` | `PROMOTED_TRACK_1` | `sandbox_engine/frontier6_outer_wall_spacetime_holonomy.mjs` |
+| **Headline 1** | `P_VS_NP_SAT_HOLONOMY_CLIFF` | `referee` (`270064051d107614`) | `2 / 2` | `Z2` Parallel-Transported `O(nnz)` Hypergraph Cavity Holonomy (`0.00e+0` exact local `Z2` gauge invariance) | `0.2054` | `PROMOTED_TRACK_1` | `sandbox_engine/headline1_p_vs_np_sat_holonomy.mjs` |
+| **Headline 2** | `QEC_COHERENT_SU2_HOLONOMY` | `referee` (`270064051d107614`) | `2 / 2` | Dual-Syndrome `(sZ, sX)` Coherent Non-Abelian `SU(2)` Logical Holonomy (`0.00e+0` exact stabilizer gauge invariance) | `0.1834` | `PROMOTED_TRACK_1` | `sandbox_engine/headline2_qec_coherent_su2_holonomy.mjs` |
 
 All nine runs rejected all three built-in anti-gaming negative controls (`CTRL-ELASTIC-CRANK`, `CTRL-SINGLE-DOMAIN-OVERFIT`, `CTRL-WEAK-NOISE-ABLATION`).
 
 ---
 
 ## Campaign 0: Rung 2 Escalation (`Z2` Signed Frustration)
-**Script:** `node src/prove_rung2_eshelby.mjs`
+**Script:** `node sandbox_engine/prove_rung2_eshelby.mjs`
 
 ### Plain-English Summary
 Unsigned force-chain / cluster predictors (Rung 0) fail on jammed amorphous solids because mechanical rearrangements have signed four-lobe (Eshelby) stress fields that load some neighbors while unloading others.
@@ -52,7 +52,7 @@ Escalated to strictly `O(N)` 18-step sparse Conjugate-Gradient Maloney–Lemaît
 ---
 
 ## Frontier 1: Rung 1 x Rung 2 — The Non-Reciprocal Frustration Collision
-**Script:** `node src/frontier1_nonreciprocal_frustration.mjs`  
+**Script:** `node sandbox_engine/frontier1_nonreciprocal_frustration.mjs`  
 **Router Branch:** `RUNG_1x2_NONRECIPROCAL_FRUSTRATION`  
 **Referee Preset:** `referee` (`configHash = 270064051d107614`, runtime `6.07 s`)
 
@@ -89,7 +89,7 @@ Decompose any real coupling matrix `J = S + K` (`S = S^T`, `K = -K^T`):
 ---
 
 ## Frontier 2: Rung 1 x Rung 3 — The Non-Hermitian U(1) Holonomy Collision
-**Script:** `node src/frontier2_nonhermitian_u1_holonomy.mjs`  
+**Script:** `node sandbox_engine/frontier2_nonhermitian_u1_holonomy.mjs`  
 **Router Branch:** `RUNG_1x3_NONHERMITIAN_U1_HOLONOMY`  
 **Referee Preset:** `referee` (`configHash = 270064051d107614`, runtime `5.74 s`)
 
@@ -136,7 +136,7 @@ Verified algebraically to `8.38e-16` (eigensolver residual `<= 2.96e-13`):
 ---
 
 ## Frontier 3: Rung 1 x Rung 4 — The Non-Hermitian Non-Abelian SU(2) Holonomy Collision
-**Script:** `node src/frontier3_nonhermitian_su2_holonomy.mjs`  
+**Script:** `node sandbox_engine/frontier3_nonhermitian_su2_holonomy.mjs`  
 **Router Branch:** `RUNG_1x4_NONHERMITIAN_SU2_HOLONOMY`  
 **Referee Preset:** `referee` (`configHash = 270064051d107614`, runtime `4.93 s`)
 
@@ -186,7 +186,7 @@ J^{(0)}_{ij, a} = Im Tr_2( sigma_a * M^{(0)}_{ij} ),   a in {x, y, z}
 ---
 
 ## Frontier 4: Rung 2 x Rung 3 — The Frustrated Gauge-Holonomy Collision (`Z2` x `U(1)`)
-**Script:** `node src/frontier4_frustrated_u1_holonomy.mjs`  
+**Script:** `node sandbox_engine/frontier4_frustrated_u1_holonomy.mjs`  
 **Router Branch:** `RUNG_2x3_FRUSTRATED_U1_HOLONOMY`  
 **Referee Preset:** `referee` (`configHash = 270064051d107614`, runtime `4.11 s`)
 
@@ -232,7 +232,7 @@ Since `V_x = -i[X, K]` and `V_y = -i[Y, K]` are the quantum velocity operators, 
 ---
 
 ## Frontier 5: Rung 2 x Rung 4 — The Non-Abelian Frustrated Holonomy Collision (`Z2` x `SU(2)`)
-**Script:** `node src/frontier5_frustrated_su2_holonomy.mjs`  
+**Script:** `node sandbox_engine/frontier5_frustrated_su2_holonomy.mjs`  
 **Router Branch:** `RUNG_2x4_FRUSTRATED_SU2_HOLONOMY`  
 **Referee Preset:** `referee` (`configHash = 270064051d107614`, runtime `4.78 s`)
 
@@ -279,7 +279,7 @@ Without Yang-Mills parallel transport `P_{0<-i}`, random local `SU(2)` site fram
 ---
 
 ## Frontier 6: The Outer Wall — Spacetime / Moving-Target Holonomy & Minimax Adversarial Boundary
-**Script:** `node src/frontier6_outer_wall_spacetime_holonomy.mjs`  
+**Script:** `node sandbox_engine/frontier6_outer_wall_spacetime_holonomy.mjs`  
 **Router Branch:** `OUTER_WALL_SPACETIME_HOLONOMY`  
 **Referee Preset:** `referee` (`configHash = 270064051d107614`, runtime `4.27 s`)
 
@@ -347,7 +347,7 @@ All five cross-regime static collisions on the H1-Holonomy Ladder (`Rung 1 x Run
 ---
 
 ## Headline Arena 1: The P vs NP Hardness Cliff (`3-SAT` & Discontinuous `(2+p)`-SAT)
-**Script:** `node src/headline1_p_vs_np_sat_holonomy.mjs --mode=referee`  
+**Script:** `node sandbox_engine/headline1_p_vs_np_sat_holonomy.mjs --mode=referee`  
 **Referee Preset:** Untouched `referee` (`configHash = 270064051d107614`, runtime `6.80 s`, all 3 negative controls rejected)
 
 ### Honest Scope & Physics
@@ -381,7 +381,7 @@ Does NOT claim to solve `P vs NP`. Tests whether strictly `O(nnz)`, zero-backtra
 ---
 
 ## Headline Arena 2: Quantum Error Correction Under Coherent Non-Abelian `SU(2)` Drift
-**Script:** `node src/headline2_qec_coherent_su2_holonomy.mjs --mode=referee`  
+**Script:** `node sandbox_engine/headline2_qec_coherent_su2_holonomy.mjs --mode=referee`  
 **Referee Preset:** Untouched `referee` (`configHash = 270064051d107614`, runtime `1.50 s`, all 3 negative controls rejected)
 
 ### Exact Quantum Physics & Dual-Syndrome `SU(2)` Holonomy
@@ -409,5 +409,42 @@ Simulates full `2^n` Hilbert-space unitary evolution + exact minimum-weight synd
 ### Two Compiled QEC Outer Walls
 1. **Wall A (Randomized Compiling / Pauli Twirl Collapse):** Averaging 120 random Pauli twirl frames collapses coherent aligned `+X` Surface-Code `P_L` from `4.290e-2` straight down to `1.589e-2` (matching the incoherent floor `1.624e-2`, `2.70x` suppression).
 2. **Wall B (Correlated 2-Qubit Entangling `XX` Crosstalk Wall):** With zero single-qubit drift (`theta_q = 0`), every 1-qubit predictor (including `R4_CoherentSU2Holonomy`) reads `0.00e+0` identically while correlated `exp(-i J X_p X_q)` crosstalk leaks `P_L = 3.818e-1` (`38.2%` logical error) — proving correlated 2-qubit crosstalk escapes 1-body site holonomy and requires 2-body link gauge terms.
+
+---
+
+## Headline Arena 3: Systemic Cascade Failures (Power Grids & Interbank Financial Clearing)
+**Script:** `node sandbox_engine/headline3_systemic_cascade_holonomy.mjs --mode=referee`  
+**Referee Preset:** Untouched `referee` (`configHash = 270064051d107614`, runtime `5.41 s`, all 3 negative controls rejected)
+
+### Unifying Cascade Physics & Exact Gauge Invariance
+Tests whether closed-loop **Cascade Cycle Holonomy** predicts catastrophic systemic collapses across two completely disjoint real-world infrastructure networks when local stress metrics (line thermal utilization, Basel III bank capital buffers, total leverage) AND undirected/unsigned graph baselines are matched and neutralized:
+1. **Power Grids (`RUNG_2_Z2_SIGNED_FRUSTRATION`):** Under arbitrary local `Z2` edge-orientation flips (`sigma_e in {+1, -1}`), `f_e -> sigma_e f_e` and `LODF[e, k] -> sigma_e sigma_k LODF[e, k]`, so the oriented Kirchhoff loop-transfer operator `sgn(f_e) * LODF[e, k] * sgn(f_k)` is **100% exactly `Z2` gauge invariant**. Retaining the sign distinguishes constructive overload amplification from destructive unloading cancellation around closed meshed cycles.
+2. **Interbank Financial Clearing (`RUNG_1_RPLUS_NONRECIPROCAL_CURL`):** Under exact Eisenberg–Noe (2001) + Rogers–Veraart (2013) bankruptcy-friction clearing, the netted directed vulnerability propagator `K_net[j, i] = max(0, L[i, j] - L[j, i]) / E_j` yields cycle-trace spectral holonomy invariants `Tr(K_net^m)^(1/m)` (`m = 2..8`) that are **100% invariant** under arbitrary diagonal similarity rescaling `D K D^{-1}` and bank permutation `P K P^T`, and vanish identically (`0.00e+0`) on any acyclic DAG or bilaterally netted network!
+
+### Part 0 Exact Verification
+- **Power Grid `Z2` Edge-Orientation Gauge Invariance (20 grids):** `max |dHol| = 1.78e-15`.
+- **Power Grid Signed-Loop Cascade Switch (twin 4-bus grids, IDENTICAL topology, capacities `C_e`, `maxUtil = 0.833`, `|f_0| = 2.0`, and `|LODF|`):** Destructive unloading gives `0` secondary trips (`1` intact island, `SignedHol = 0.435`) -> Constructive reinforcement gives `2` secondary trips (`2` disconnected islands, `SignedHol = 2.817`).
+- **Financial Cycle Holonomy Invariance (20 nets):** Bank permutation `max |dHol| = 8.88e-16`; diagonal similarity `D K D^{-1}` `max |dTr(K^3)| = 8.88e-16`.
+- **Interbank Debt-Ring Switch (12 banks, IDENTICAL equity `0.65`, IDENTICAL leverage `3.08`, IDENTICAL undirected ring):** Bilaterally netted twin defaults `2/12` (zero contagion, `DirHol = 0.00e+0`) -> Chiral directed debt ring suffers **`12/12` total systemic collapse** (`DirHol = 2.754`).
+
+### Disjoint `K = 2` Referee Results (`PROMOTED_TRACK_1`, min structured ablation drop `0.2904`)
+1. **Domain 1 — `260` Matched Meshed DC Power Grids (`N = 28` buses, `52` lines, exact multi-island DC cascade, fixed `maxUtil = 0.78`, cascade rate `75.0%`, mean `18.83` trips):**
+   - `MaxLocalLoading`: `0.5060 ± 0.0355` (`p = 0.8824` — neutralized!)
+   - `FiedlerConnectivity (-lambda_2)`: `0.5632 ± 0.0392` (`p = 0.1193`)
+   - `MeanThermalStress`: `0.5647 ± 0.0394` (`p = 0.1183`)
+   - `UnsignedLODF_Ablation` (EXACT same margins, graph, and `|LODF|`, dropping ONLY Kirchhoff loop sign!): `0.6118 ± 0.0436` (`-0.2904` drop!)
+   - `FlowSignScrambled_Ablation`: `0.6458 ± 0.0394`
+   - **`R2_SignedCycleCascadeHolonomy`: `0.9022 ± 0.0230` (`z = 17.51`, `p = 0.0003`, `+0.2564` margin over best baseline)**
+2. **Domain 2 — `260` Matched Interbank Clearing Networks (`N = 30` banks, exact Eisenberg–Noe clearing, matched Tier-1 capital ratios & fixed per-edge asymmetry `|L_ij - L_ji|`, systemic contagion rate `46.2%`, max `30/30` banks):**
+   - `DirectionScrambled_Ablation` (EXACT same local edge asymmetry `|L_ij - L_ji|`!): `0.4884 ± 0.0365` (`p = 0.7501` — neutralized!)
+   - `SymmetrizedExposure_Ablation` (EXACT same bilateral volume & bank equity!): `0.5072 ± 0.0355` (`p = 0.8457`, `-0.4279` drop!)
+   - `Basel_MinCapitalRatio (1/min)`: `0.5504 ± 0.0367` (`p = 0.1639` — neutralized!)
+   - `Macro_TotalInterbankLeverage`: `0.5964 ± 0.0359`
+   - **`R1_DirectedCycleClearingHol`: `0.9351 ± 0.0147` (`z = 29.52`, `p = 0.0003`, `+0.3387` margin over best two-sided baseline)**
+
+### Two Compiled Systemic Cascade Outer Walls
+1. **Wall A (Power Grid — Common-Mode Global Load Overload):** Under a uniform heatwave/storm load spike (`P -> alpha * P`) driving zero-hop direct thermal breaches, scale-invariant pure cycle-sign alignment stays blind (`AUC = 0.4911`) while direct `Local MaxLoading` dominates (`AUC = 0.9998`) — proving cycle holonomy complements, and never replaces, basic thermal-limit monitoring.
+2. **Wall B (Finance — Common-Asset Fire-Sale Contagion on an Acyclic Bank Graph, SVB / 2008 MBS Mechanism):** On a strictly acyclic bank-to-bank tree (`N = 24`), bank-to-bank cycle holonomy reads **`0.00e+0` identically** (`AUC = 0.5000`) while shared illiquid-asset price-impact feedback collapses up to **`24/24` banks** (`Shared-Asset Concentration AUC = 0.9993`) — proving fire-sale cascades require lifting the operator to the bipartite bank–asset hypergraph.
+
 
 

@@ -1,11 +1,11 @@
 #!/usr/bin/env node
 /**
- * Master zero-dependency verification runner for all 7 H1-Holonomy Frontier campaigns.
+ * Master zero-dependency verification runner for all 10 H1-Holonomy Frontier campaigns.
  *
  * Usage:
- *   node scripts/run_all.mjs                  # Runs Rung 2 (standard) + Frontiers 1-6 (referee) in parallel
+ *   node scripts/run_all.mjs                  # Runs Rung 2 (standard) + Frontiers 1-6 + Headlines 1-3 (referee) in parallel
  *   node scripts/run_all.mjs --sequential     # Run campaigns one-by-one
- *   node scripts/run_all.mjs --mode=standard  # Faster preset for Frontiers 1-6
+ *   node scripts/run_all.mjs --mode=standard  # Faster preset for Frontiers 1-6 & Headlines 1-3
  *   node scripts/run_all.mjs --no-write       # Skip updating receipts/latest_verification.json
  */
 
@@ -85,6 +85,13 @@ const CAMPAIGNS = [
     id: "headline2",
     label: "Headline 2: QEC Under Coherent SU(2) Drift (Surface & Steane)",
     script: "src/headline2_qec_coherent_su2_holonomy.mjs",
+    extraArgs: [`--mode=${frontierMode}`],
+    expectedMode: frontierMode,
+  },
+  {
+    id: "headline3",
+    label: "Headline 3: Systemic Cascades (Power Grids & Interbank Clearing)",
+    script: "src/headline3_systemic_cascade_holonomy.mjs",
     extraArgs: [`--mode=${frontierMode}`],
     expectedMode: frontierMode,
   },
