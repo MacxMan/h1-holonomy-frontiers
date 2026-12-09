@@ -121,7 +121,7 @@ By construction, the entry-wise equality $H^{(1)}(\mathcal{T}_{\text{coh}}) \equ
 
 ### Executable Verification
 - **Headline 3 Wall B** (`src/headline3_systemic_cascade_holonomy.mjs`): Proves direct-graph `H1 = 0.00e+0` (`AUC = 0.5000`) on acyclic SVB/2008 fire-sale trees.
-- **Headline 4** (`src/headline4_bipartite_hypergraph_holonomy.mjs`, `configHash = 270064051d107614`): Breaks Wall B via bipartite $H_1(B)$ lift (`AUC = 0.9999` finance, `0.9854` cloud/supply-chain).
+- **Headline 4** (`src/headline4_bipartite_hypergraph_holonomy.mjs`, `configHash = 270064051d107614`): Breaks Wall B via bipartite $H_1(B)$ lift (`AUC = 0.9659` SVB HTM→AFS fire sales, `0.9805` microbial syntrophic extinctions, min ablation drop `0.2625`).
 - **Headline 5** (`src/headline5_higher_order_h2_simplicial_holonomy.mjs`, `configHash = 270064051d107614`): Implements the exact $K_{4,4}$ dual-slot partition theorem (`H[i][a] === 0.25` identical!), neutralizing `Pairwise_H1` to `0.4705` (Supply-Chain BOM) and `0.5427` (Gene Synthetic Lethality) while `H2` 2-Simplex Holonomy achieves `AUC = 0.9128` (`+0.3819` margin) and `AUC = 0.9380` (`+0.3953` margin).
 
 ---
