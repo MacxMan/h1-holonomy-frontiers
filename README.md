@@ -4,7 +4,7 @@
 **Runtime:** Zero external dependencies — pure Node.js (`>= 18.0.0`)  
 **Frozen Referee Config Receipt:** `configHash = 270064051d107614`
 
-A self-contained, deterministic, zero-dependency discovery and falsification benchmark suite auditing **all five cross-regime static collisions on the H1-Holonomy Ladder** (`Rung 1 x Rung 2`, `Rung 1 x Rung 3`, `Rung 1 x Rung 4`, `Rung 2 x Rung 3`, `Rung 2 x Rung 4`), plus the **Rung 2 Escalation Proof** and **Frontier 6: The Outer Wall** (Spacetime / Moving-Target Holonomy & Minimax Adversarial Boundary).
+A self-contained, deterministic, zero-dependency discovery and falsification benchmark suite auditing **all five cross-regime static collisions on the H1-Holonomy Ladder** (`Rung 1 x Rung 2`, `Rung 1 x Rung 3`, `Rung 1 x Rung 4`, `Rung 2 x Rung 3`, `Rung 2 x Rung 4`), the **Rung 2 Escalation Proof**, **Frontier 6: The Outer Wall** (Spacetime / Moving-Target Holonomy & Minimax Adversarial Boundary), plus **two Headline Application Arenas** (**P vs NP Satisfiability Phase Cliff** and **Quantum Error Correction under Coherent `SU(2)` Drift**).
 
 Every campaign is gated by the same tunable two-track engine (`src/sandbox_harness.mjs`), which enforces:
 - **Zero-lookahead predictors** (no matrix inversions, matrix exponentials, or eigensolves inside any predictor).
@@ -20,7 +20,7 @@ Every campaign is gated by the same tunable two-track engine (`src/sandbox_harne
 Requires only Node.js 18+:
 
 ```bash
-# Run all 7 campaigns end-to-end (~35s total) and write receipts/latest_verification.json
+# Run all 9 campaigns end-to-end (~38s wall time in parallel) and write receipts/latest_verification.json
 node scripts/run_all.mjs
 
 # Or run via npm scripts
@@ -37,6 +37,8 @@ npm run frontier3
 npm run frontier4
 npm run frontier5
 npm run frontier6
+npm run headline1
+npm run headline2
 ```
 
 Switch adjudication strictness (`explore`, `standard`, `referee`):
@@ -50,17 +52,19 @@ node scripts/run_all.mjs --mode=standard
 
 ## Adjudicated Referee Ledger
 
-All six Frontier campaigns pass under the identical frozen `referee` preset (`configHash = 270064051d107614`), rejecting all three anti-gaming negative controls.
+All six Frontier campaigns and both Headline Arenas pass under the identical frozen `referee` preset (`configHash = 270064051d107614`), rejecting all three anti-gaming negative controls.
 
-| Campaign | Collision / Rung | Mode & Hash | Domains (`K`) | Winning Zero-Lookahead Invariant | Min Ablation Drop | Verdict |
+| Campaign | Collision / Arena | Mode & Hash | Domains (`K`) | Winning Zero-Lookahead Invariant | Min Ablation Drop | Verdict |
 | :--- | :--- | :--- | :---: | :--- | :---: | :--- |
 | **Campaign 0** | `RUNG_2_Z2_SIGNED_FRUSTRATION` | `standard` | `2 / 2` | `O(N)` 18-step Sparse-CG Non-Affine Shear Modulus + Signed `Z2` Bootstrap Web | `0.0724` | `PROMOTED_TRACK_1` |
 | **Frontier 1** | `RUNG_1x2_NONRECIPROCAL_FRUSTRATION` | `referee` (`270064051d107614`) | `2 / 2` | Non-Normal Commutator `[J, J^T] = -2[S, K]` & Signed Directed Fusion | `0.1001` | `PROMOTED_TRACK_1` |
 | **Frontier 2** | `RUNG_1x3_NONHERMITIAN_U1_HOLONOMY` | `referee` (`270064051d107614`) | `2 / 2` | Double-Commutator Chiral Flow `Im((-1/2[H1,[H1,H2]])_{ij} H1_{ji})` | `0.2331` | `PROMOTED_TRACK_1` |
 | **Frontier 3** | `RUNG_1x4_NONHERMITIAN_SU2_HOLONOMY` | `referee` (`270064051d107614`) | `2 / 2` | Yang-Mills Parallel-Transported Pauli Double-Commutator Flow | `0.1015` | `PROMOTED_TRACK_1` |
-| **Frontier 4** | `RUNG_2x3_FRUSTRATED_U1_HOLONOMY` | `referee` (`270064051d107614`) | `2 / 2` | Orthogonal Hermitian Quadrature Pair: Real Frustration `1 - Tr(K^3)/Tr(|K|^3)` & Velocity-Commutator `(1/12i) Tr(K[[X,K],[Y,K]])` | `0.2792` | `PROMOTED_TRACK_1` |
+| **Frontier 4** | `RUNG_2x3_FRUSTRATED_U1_HOLONOMY` | `referee` (`270064051d107614`) | `2 / 2` | Orthogonal Hermitian Quadrature Pair: Real Frustration `1 - Tr(K^3)/Tr(abs(K)^3)` & Velocity-Commutator `(1/12i) Tr(K[[X,K],[Y,K]])` | `0.2792` | `PROMOTED_TRACK_1` |
 | **Frontier 5** | `RUNG_2x4_FRUSTRATED_SU2_HOLONOMY` | `referee` (`270064051d107614`) | `2 / 2` | Non-Abelian Kramers-TRS Quadrature Pair: Real `SU(2)` Frustration & Yang-Mills Pauli Velocity-Commutator | `0.0809` | `PROMOTED_TRACK_1` |
-| **Frontier 6** | `OUTER_WALL_SPACETIME_HOLONOMY` | `referee` (`270064051d107614`) | `2 / 2` | Pairwise Spacetime Commutator `mean ||[A_{k+1}, A_k]||_F` & Stroboscopic Gauge-Invariant Cyclic Loop Commutator `M_cyc = sum [H_{k+1}, H_k]` | `0.1282` | `PROMOTED_TRACK_1` |
+| **Frontier 6** | `OUTER_WALL_SPACETIME_HOLONOMY` | `referee` (`270064051d107614`) | `2 / 2` | Pairwise Spacetime Commutator `mean norm_F([A_{k+1}, A_k])` & Stroboscopic Gauge-Invariant Cyclic Loop Commutator `M_cyc = sum [H_{k+1}, H_k]` | `0.1282` | `PROMOTED_TRACK_1` |
+| **Headline 1** | `P_VS_NP_SAT_HOLONOMY_CLIFF` | `referee` (`270064051d107614`) | `2 / 2` | `Z2` Parallel-Transported `O(nnz)` Hypergraph Cavity Holonomy (`0.00e+0` local `Z2` gauge invariance) | `0.2054` | `PROMOTED_TRACK_1` |
+| **Headline 2** | `QEC_COHERENT_SU2_HOLONOMY` | `referee` (`270064051d107614`) | `2 / 2` | Dual-Syndrome `(sZ, sX)` Coherent Non-Abelian `SU(2)` Logical Holonomy (`0.00e+0` stabilizer gauge invariance) | `0.1834` | `PROMOTED_TRACK_1` |
 
 Full mathematical derivations, Round-1 rejections, ablation tables, and compiled falsified boundaries for every campaign live in [`docs/FRONTIER_FINDINGS_LOG.md`](docs/FRONTIER_FINDINGS_LOG.md).
 
@@ -76,6 +80,8 @@ Full mathematical derivations, Round-1 rejections, ablation tables, and compiled
 6. **Frontier 6 (The Outer Wall — Spacetime & Minimax Holonomy):** 100% real, 100% symmetric at every frozen instant (knocking out all 5 static frontiers!). Closing the time loop into the stroboscopic gauge-invariant cyclic commutator `M_cyc` eliminates cyclic-palindrome false positives (`max = 1.24e-15`), hits `0.9893` AUC (`89/90 = 98.9%` pumping direction accuracy), catches switched-network blow-ups (`0.9685` AUC), and compiles both Outer Walls:
    - **Wall A:** Figure-8 higher-order drive zeroes 1st-order `M_cyc` (`5.37e-15`) while pumping live current via 2nd-order `[H, [H, H]]`.
    - **Wall B:** Active online Goodhart adversary crushes static (`6.8%`) and deterministic chasing (`4.8%`) auditors, while a randomized Minimax Exp3 holonomy auditor holds the theoretical `25%` von Neumann floor (`24.5%`).
+7. **Headline Arena 1 (P vs NP Hardness Cliff — Balanced `3-SAT` & Discontinuous `(2+p)`-SAT):** At strictly fixed `(N, M)` (clause density identically `0.5000`) and neutralized node polarity (`0.5084`), `Z2` parallel-transported `O(nnz)` Hypergraph Cavity Holonomy hits `0.7869` AUC on Balanced `3-SAT` (`+0.2054`), `0.9289` on Discontinuous `(2+p)`-SAT (`+0.3286`), and `0.8411` on Community `3-SAT` (`+0.2382`), while explicitly compiling both P vs NP Walls (fixed-topology `3-XOR-SAT` global `GF(2)` parity stealth + the glassy shattering trap marching `34.5% -> 100.0%` from `N = 22 -> 44`).
+8. **Headline Arena 2 (Quantum Error Correction Under Coherent `SU(2)` Drift — Exact `[[9,1,3]]` Surface & `[[7,1,3]]` Steane Color Codes):** At strictly fixed physical error budget AND fixed `p_XY`, exact `2^n` quantum simulation reveals a `47.2x` coherent logical-error swing where standard Pauli-twirl models lag (`0.7114` Surface, `0.8053` Steane). Our zero-lookahead Dual-Syndrome `(sZ, sX)` Coherent `SU(2)` Holonomy hits **`0.9983` AUC on Surface `[[9,1,3]]`** (`+0.2120`) and **`0.9887` on Steane `[[7,1,3]]`** (`+0.1834`), while compiling both QEC Outer Walls (Randomized Compiling Pauli-twirl collapse + 2-qubit entangling `XX` crosstalk escaping 1-body holonomy).
 
 ---
 
@@ -115,7 +121,9 @@ To match strict referee standards, this suite documents what failed alongside wh
     ├── frontier3_nonhermitian_su2_holonomy.mjs
     ├── frontier4_frustrated_u1_holonomy.mjs
     ├── frontier5_frustrated_su2_holonomy.mjs
-    └── frontier6_outer_wall_spacetime_holonomy.mjs
+    ├── frontier6_outer_wall_spacetime_holonomy.mjs
+    ├── headline1_p_vs_np_sat_holonomy.mjs
+    └── headline2_qec_coherent_su2_holonomy.mjs
 ```
 
 ---

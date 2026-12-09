@@ -2,7 +2,7 @@
 
 **Author:** `macxman`  
 **Engine:** `src/sandbox_harness.mjs` (Zero-Dependency Tunable Two-Track Discovery Engine, Anti-Gaming Floor + SHA-256 Frozen Config Receipts)  
-**Status:** Seven live sandbox campaigns adjudicated and archived (`Rung 2 Escalation`, `Frontier 1: Rung 1 x Rung 2`, `Frontier 2: Rung 1 x Rung 3`, `Frontier 3: Rung 1 x Rung 4`, `Frontier 4: Rung 2 x Rung 3`, `Frontier 5: Rung 2 x Rung 4`, `Frontier 6: The Outer Wall — Spacetime Holonomy & Minimax Adversarial Boundary`).
+**Status:** Nine live sandbox campaigns adjudicated and archived (`Rung 2 Escalation`, `Frontiers 1–6`, `Headline Arena 1: P vs NP SAT Cliff`, `Headline Arena 2: QEC Coherent SU(2) Drift`).
 
 ---
 
@@ -14,11 +14,13 @@
 | **Frontier 1** | `RUNG_1x2_NONRECIPROCAL_FRUSTRATION` | `referee` (`270064051d107614`) | `2 / 2` | Non-Normal Commutator `[J, J^T] = -2[S, K]` & Signed Directed Fusion | `0.1001` | `PROMOTED_TRACK_1` | `src/frontier1_nonreciprocal_frustration.mjs` |
 | **Frontier 2** | `RUNG_1x3_NONHERMITIAN_U1_HOLONOMY` | `referee` (`270064051d107614`) | `2 / 2` | Double-Commutator Gauge-Dissipation Chiral Flow `J_{ij} = Im((-1/2[H1,[H1,H2]])_{ij} H1_{ji})` | `0.2331` | `PROMOTED_TRACK_1` | `src/frontier2_nonhermitian_u1_holonomy.mjs` |
 | **Frontier 3** | `RUNG_1x4_NONHERMITIAN_SU2_HOLONOMY` | `referee` (`270064051d107614`) | `2 / 2` | Yang-Mills Parallel-Transported Pauli Double-Commutator Flow `Im Tr_2(sigma_a P_{0<-i} D_{ij} H1_{ji} P_{0<-i}^\dagger)` | `0.1015` | `PROMOTED_TRACK_1` | `src/frontier3_nonhermitian_su2_holonomy.mjs` |
-| **Frontier 4** | `RUNG_2x3_FRUSTRATED_U1_HOLONOMY` | `referee` (`270064051d107614`) | `2 / 2` | Orthogonal Hermitian Quadrature Pair: Real Frustration `1 - Tr(K^3)/Tr(|K|^3)` & Velocity-Commutator Chirality `(1/12i) Tr(K [[X,K],[Y,K]])` | `0.2792` | `PROMOTED_TRACK_1` | `src/frontier4_frustrated_u1_holonomy.mjs` |
-| **Frontier 5** | `RUNG_2x4_FRUSTRATED_SU2_HOLONOMY` | `referee` (`270064051d107614`) | `2 / 2` | Non-Abelian Hermitian Quadrature Pair: Real `SU(2)` Frustration `1 - Tr(K^3)/Tr(|K|^3)` & Yang-Mills Pauli Velocity-Commutator `(1/24) sum Im Tr_2(sigma_a P_{0<-i}(K[[X,K],[Y,K]])_{ii}P_{0<-i}^\dagger)` | `0.0809` | `PROMOTED_TRACK_1` | `src/frontier5_frustrated_su2_holonomy.mjs` |
-| **Frontier 6** | `OUTER_WALL_SPACETIME_HOLONOMY` | `referee` (`270064051d107614`) | `2 / 2` | Spacetime Pairwise Commutator `mean_k ||[A_{k+1}, A_k]||_F` & Stroboscopic Gauge-Invariant Cyclic Loop Commutator `M_cyc = sum_k [H_{(k+1) mod M}, H_k]` | `0.1282` | `PROMOTED_TRACK_1` | `src/frontier6_outer_wall_spacetime_holonomy.mjs` |
+| **Frontier 4** | `RUNG_2x3_FRUSTRATED_U1_HOLONOMY` | `referee` (`270064051d107614`) | `2 / 2` | Orthogonal Hermitian Quadrature Pair: Real Frustration `1 - Tr(K^3)/Tr(abs(K)^3)` & Velocity-Commutator Chirality `(1/12i) Tr(K [[X,K],[Y,K]])` | `0.2792` | `PROMOTED_TRACK_1` | `src/frontier4_frustrated_u1_holonomy.mjs` |
+| **Frontier 5** | `RUNG_2x4_FRUSTRATED_SU2_HOLONOMY` | `referee` (`270064051d107614`) | `2 / 2` | Non-Abelian Hermitian Quadrature Pair: Real `SU(2)` Frustration `1 - Tr(K^3)/Tr(abs(K)^3)` & Yang-Mills Pauli Velocity-Commutator `(1/24) sum Im Tr_2(sigma_a P_{0<-i}(K[[X,K],[Y,K]])_{ii}P_{0<-i}^\dagger)` | `0.0809` | `PROMOTED_TRACK_1` | `src/frontier5_frustrated_su2_holonomy.mjs` |
+| **Frontier 6** | `OUTER_WALL_SPACETIME_HOLONOMY` | `referee` (`270064051d107614`) | `2 / 2` | Spacetime Pairwise Commutator `mean_k norm_F([A_{k+1}, A_k])` & Stroboscopic Gauge-Invariant Cyclic Loop Commutator `M_cyc = sum_k [H_{(k+1) mod M}, H_k]` | `0.1282` | `PROMOTED_TRACK_1` | `src/frontier6_outer_wall_spacetime_holonomy.mjs` |
+| **Headline 1** | `P_VS_NP_SAT_HOLONOMY_CLIFF` | `referee` (`270064051d107614`) | `2 / 2` | `Z2` Parallel-Transported `O(nnz)` Hypergraph Cavity Holonomy (`0.00e+0` exact local `Z2` gauge invariance) | `0.2054` | `PROMOTED_TRACK_1` | `src/headline1_p_vs_np_sat_holonomy.mjs` |
+| **Headline 2** | `QEC_COHERENT_SU2_HOLONOMY` | `referee` (`270064051d107614`) | `2 / 2` | Dual-Syndrome `(sZ, sX)` Coherent Non-Abelian `SU(2)` Logical Holonomy (`0.00e+0` exact stabilizer gauge invariance) | `0.1834` | `PROMOTED_TRACK_1` | `src/headline2_qec_coherent_su2_holonomy.mjs` |
 
-All seven runs rejected all three built-in anti-gaming negative controls (`CTRL-ELASTIC-CRANK`, `CTRL-SINGLE-DOMAIN-OVERFIT`, `CTRL-WEAK-NOISE-ABLATION`).
+All nine runs rejected all three built-in anti-gaming negative controls (`CTRL-ELASTIC-CRANK`, `CTRL-SINGLE-DOMAIN-OVERFIT`, `CTRL-WEAK-NOISE-ABLATION`).
 
 ---
 
@@ -341,4 +343,71 @@ All five cross-regime static collisions on the H1-Holonomy Ladder (`Rung 1 x Run
 4. **F4 (`R2 x R3`):** Hermitian Orthogonal Quadrature Pair — Real Frustration & Velocity-Commutator Chirality (`+0.2792`).
 5. **F5 (`R2 x R4`):** Non-Abelian Kramers-TRS Quadrature Pair — Real `SU(2)` Frustration & Yang-Mills Pauli Velocity-Commutator (`+0.0809`).
 6. **F6 (`Outer Wall`):** Pairwise Spacetime Commutator & Stroboscopic Gauge-Invariant Cyclic Loop Commutator (`+0.1282`), bounded honestly by Wall A (higher-order figure-8 commutators) and Wall B (online Goodhart vs von Neumann Minimax Exp3 floor).
+
+---
+
+## Headline Arena 1: The P vs NP Hardness Cliff (`3-SAT` & Discontinuous `(2+p)`-SAT)
+**Script:** `node src/headline1_p_vs_np_sat_holonomy.mjs --mode=referee`  
+**Referee Preset:** Untouched `referee` (`configHash = 270064051d107614`, runtime `6.80 s`, all 3 negative controls rejected)
+
+### Honest Scope & Physics
+Does NOT claim to solve `P vs NP`. Tests whether strictly `O(nnz)`, zero-backtracking, `100%` local `Z2`-gauge-invariant signed loop holonomy detects the exact `SAT / UNSAT` phase cliff at **strictly fixed `(N, M)`** (clause density `alpha` identically `0.5000`), while explicitly compiling the two `P vs NP` Outer Walls showing why local holonomy cannot collapse `NP` to `P`.
+
+### Part 0 Exact Verification
+- 20-formula local `Z2` variable-flip gauge invariance (`x_i -> ~x_i`): `max |dCavityHol| = 0.00e+0`, `max |dLinFlip| = 0.00e+0`.
+- Sign-stripped R0 trivial control (all signs `+1`): `CavityHol = 2.01e-21`, `LinFlip = 0.00e+0`.
+- 3-var SAT triangle (`SAT = true`): `CavityHol = 0.0001`, `LinFlip = 0.0000` -> 1 twisted bond (`SAT = false`): `CavityHol = 1.0046`, `LinFlip = 0.2553`.
+
+### Disjoint `K = 2` Referee Results (`PROMOTED_TRACK_1`, min signed-loop drop `0.2054`)
+1. **Domain 1 — `260` Polarity-Balanced Critical 3-SAT (`N = 30, M = 108, alpha = 3.60`, `UNSAT = 54.2%`, exact DPLL, node polarity neutralized `|pos_v - neg_v| <= 1`):**
+   - `R0_UnsignedDegVar`: `0.5815 ± 0.0352`
+   - `R0_UnsignedOverlap`: `0.5156 ± 0.0357`
+   - `R2_NodePolarityBalance`: `0.5084 ± 0.0374` (`p = 0.7992` — neutralized!)
+   - `R2_NaiveIsingTrJ3`: `0.5017 ± 0.0362` (`p = 0.9620` — 2-body triangle frustration fails on 3-body hypergraphs!)
+   - `R2_LoopScrambledAblation` (EXACT same hypergraph + EXACT same `(pos_v, neg_v)` per variable!): `0.5522 ± 0.0365` (`p = 0.1608`)
+   - `R2_LinearFlipLoopHolonomy` (pure 3-hop `x -> ~x -> x` walk, zero iteration): `0.6730 ± 0.0339` (`z = 5.10`, `p = 0.0010`)
+   - **`R2_HypergraphCavityHolonomy`: `0.7869 ± 0.0270` (`z = 10.64`, `p = 0.0010`, `+0.2054` margin)**
+2. **Domain 2 — `260` Discontinuous `(2+p)`-SAT (`p = 0.5`, Monasson–Zecchina 1999 *Nature* NP-complete tricritical cliff, `N = 34, M = 80`, `UNSAT = 45.0%`):**
+   - `R0_UnsignedDegVar`: `0.5236`, `R2_NodePolarityBalance`: `0.5585`, `R2_LoopScrambledAblation`: `0.6003`
+   - **`R2_HypergraphCavityHolonomy`: `0.9289 ± 0.0166` (`z = 25.90`, `p = 0.0010`, `+0.3286` margin)**
+3. **Bonus Check — `200` Community-Clustered Industrial-Style 3-SAT (`N = 32, M = 136`, `UNSAT = 42.5%`):**
+   - `R2_NodePolarityBalance`: `0.6029`, `R2_LoopScrambledAblation`: `0.5384`
+   - **`R2_HypergraphCavityHolonomy`: `0.8411 ± 0.0275` (`z = 12.39`, `p = 0.0010`, `+0.2382` margin)**
+
+### Two Compiled P vs NP Outer Walls
+1. **Wall A (Global `GF(2)` Parity Stealth — Fixed-Topology `3-XOR-SAT`, `N = 40, M = 37`, `UNSAT = 47.5%`):** Local `Tr(J^3)` drops to `0.4574` (`p = 0.2625`) and local 16-sweep cavity drops to `0.6015` (vs `1.0000` for global `GF(2)` Gaussian elimination).
+2. **Wall B (Finite-Depth Glassy Scaling Wall — Polarity-Balanced 3-SAT `N = 22 -> 30 -> 38 -> 44`):** Exact DPLL grows `13.2 -> 22.4 -> 32.1 -> 44.0` nodes while fixed-depth `O(nnz)` cavity stays linear (`1.64 -> 4.14 ms`, `AUC = 0.8559 -> 0.8364 -> 0.6979 -> 0.7606`), yet the fraction of true `SAT` instances trapped above zero energy marches straight **`34.5% -> 65.6% -> 85.0% -> 100.0%`** — visualizing the glassy shattering barrier directly.
+
+---
+
+## Headline Arena 2: Quantum Error Correction Under Coherent Non-Abelian `SU(2)` Drift
+**Script:** `node src/headline2_qec_coherent_su2_holonomy.mjs --mode=referee`  
+**Referee Preset:** Untouched `referee` (`configHash = 270064051d107614`, runtime `1.50 s`, all 3 negative controls rejected)
+
+### Exact Quantum Physics & Dual-Syndrome `SU(2)` Holonomy
+Simulates full `2^n` Hilbert-space unitary evolution + exact minimum-weight syndrome decoding on two disjoint distance-3 CSS topological quantum codes under coherent single-qubit `SU(2)` over-rotation drift (`U_q = c_q I - i (a_x X + a_y Y + a_z Z)`) at **strictly fixed total physical error budget AND fixed `p_XY`**. Using the exact non-Abelian identity `(-i a_x X_q - i a_y Y_q) = X_q (-i a_x I + a_y Z_q)` plus the Pauli anticommutation phase `(-1)^{|(eX ^ eX_ref) & eZ|}`, our zero-lookahead `O(n * |coset|)` predictor sums complex amplitudes inside each dual-syndrome `(sZ, sX)` homology sector BEFORE squaring — with ZERO `2^n` state-vector simulation!
+
+### Part 0 Exact Quantum Verification
+- 512-dim Hilbert-space unitarity residual: `2.22e-15`.
+- Stabilizer conjugation gauge invariance (15 random checks): `max |dP_L| = 3.90e-18`, `max |dHol| = 0.00e+0`.
+- **`20.3x` Coherent Amplification vs Destructive Cancellation Switch** on `[[9, 1, 3]]` Rotated Surface Code at IDENTICAL `theta = 0.36 rad` and IDENTICAL Pauli-twirl rate (`1.624e-2`): Uniform `+X` gives `Exact P_L = 4.290e-2` vs Alternating `+X / -X` giving `Exact P_L = 2.115e-3` (and Pure `+Z` giving `0.000e+0`).
+
+### Disjoint `K = 2` Exact Quantum Referee Results (`PROMOTED_TRACK_1`, min coherent-ablation drop `0.1834`)
+1. **Domain 1 — `260` Exact `[[9, 1, 3]]` Rotated Surface Code Circuits (`512`-dim Hilbert space, fixed `p_phys` & `p_XY`, `47.2x` coherent `P_L` swing):**
+   - `R0_PhysicalErrorBudget`: `0.4838 ± 0.0341` (`p = 0.6334`)
+   - `R1_SumBitFlipRate`: `0.5079 ± 0.0357` (`p = 0.8202`)
+   - `R2_IncoherentPauliTwirl`: `0.7114 ± 0.0332`
+   - `R4_XOnlyCoherentAblation` (dropping non-Abelian `Y = i X Z`): `0.7863 ± 0.0349`
+   - **`R4_CoherentSU2Holonomy`: `0.9983 ± 0.0015` (`z = 338.86`, `p = 0.0010`, `+0.2120` margin over X-only, `+0.2869` over Pauli twirl)**
+2. **Domain 2 — `260` Exact `[[7, 1, 3]]` Steane Triangular Color Code Circuits (`128`-dim self-dual CSS, fixed `p_phys` & `p_XY`):**
+   - `R0_PhysicalErrorBudget`: `0.4434 ± 0.0345`
+   - `R1_SumBitFlipRate`: `0.4494 ± 0.0339`
+   - `R4_XOnlyCoherentAblation`: `0.6880 ± 0.0409`
+   - `R2_IncoherentPauliTwirl`: `0.8053 ± 0.0272`
+   - **`R4_CoherentSU2Holonomy`: `0.9887 ± 0.0043` (`z = 113.96`, `p = 0.0010`, `+0.1834` margin over Pauli twirl, `+0.3007` over X-only)**
+
+### Two Compiled QEC Outer Walls
+1. **Wall A (Randomized Compiling / Pauli Twirl Collapse):** Averaging 120 random Pauli twirl frames collapses coherent aligned `+X` Surface-Code `P_L` from `4.290e-2` straight down to `1.589e-2` (matching the incoherent floor `1.624e-2`, `2.70x` suppression).
+2. **Wall B (Correlated 2-Qubit Entangling `XX` Crosstalk Wall):** With zero single-qubit drift (`theta_q = 0`), every 1-qubit predictor (including `R4_CoherentSU2Holonomy`) reads `0.00e+0` identically while correlated `exp(-i J X_p X_q)` crosstalk leaks `P_L = 3.818e-1` (`38.2%` logical error) — proving correlated 2-qubit crosstalk escapes 1-body site holonomy and requires 2-body link gauge terms.
+
 

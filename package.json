@@ -33,6 +33,8 @@
     "frontier3": "node src/frontier3_nonhermitian_su2_holonomy.mjs --mode=referee",
     "frontier4": "node src/frontier4_frustrated_u1_holonomy.mjs --mode=referee",
     "frontier5": "node src/frontier5_frustrated_su2_holonomy.mjs --mode=referee",
-    "frontier6": "node src/frontier6_outer_wall_spacetime_holonomy.mjs --mode=referee"
+    "frontier6": "node src/frontier6_outer_wall_spacetime_holonomy.mjs --mode=referee",
+    "headline1": "node src/headline1_p_vs_np_sat_holonomy.mjs --mode=referee",
+    "headline2": "node src/headline2_qec_coherent_su2_holonomy.mjs --mode=referee"
   }
 }

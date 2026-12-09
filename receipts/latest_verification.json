@@ -2,12 +2,12 @@
   "author": "macxman",
   "nodeVersion": "v22.23.5",
   "frontierMode": "referee",
-  "verifiedAtUtc": "2026-12-09T18:54:37.615Z",
-  "totalCampaigns": 7,
-  "passedCampaigns": 7,
+  "verifiedAtUtc": "2026-12-09T19:19:56.633Z",
+  "totalCampaigns": 9,
+  "passedCampaigns": 9,
   "frontierConfigHash": "270064051d107614",
   "frontierHashConsistent": true,
-  "totalElapsedSec": 37.23,
+  "totalElapsedSec": 38.74,
   "allPassed": true,
   "campaigns": [
     {
@@ -20,7 +20,7 @@
       "configHash": null,
       "minAblationDrop": 0.0724,
       "controlsChecked": true,
-      "elapsedSec": 37.23
+      "elapsedSec": 38.74
     },
     {
       "id": "frontier1",
@@ -32,7 +32,7 @@
       "configHash": "270064051d107614",
       "minAblationDrop": 0.1001,
       "controlsChecked": true,
-      "elapsedSec": 13.3
+      "elapsedSec": 15.97
     },
     {
       "id": "frontier2",
@@ -44,7 +44,7 @@
       "configHash": "270064051d107614",
       "minAblationDrop": 0.2331,
       "controlsChecked": true,
-      "elapsedSec": 13.16
+      "elapsedSec": 15.82
     },
     {
       "id": "frontier3",
@@ -56,7 +56,7 @@
       "configHash": "270064051d107614",
       "minAblationDrop": 0.1015,
       "controlsChecked": true,
-      "elapsedSec": 12.72
+      "elapsedSec": 15.05
     },
     {
       "id": "frontier4",
@@ -68,7 +68,7 @@
       "configHash": "270064051d107614",
       "minAblationDrop": 0.2792,
       "controlsChecked": true,
-      "elapsedSec": 11.63
+      "elapsedSec": 13.89
     },
     {
       "id": "frontier5",
@@ -80,7 +80,7 @@
       "configHash": "270064051d107614",
       "minAblationDrop": 0.0809,
       "controlsChecked": true,
-      "elapsedSec": 11.96
+      "elapsedSec": 15.01
     },
     {
       "id": "frontier6",
@@ -92,7 +92,31 @@
       "configHash": "270064051d107614",
       "minAblationDrop": 0.1282,
       "controlsChecked": true,
-      "elapsedSec": 11.53
+      "elapsedSec": 13.59
+    },
+    {
+      "id": "headline1",
+      "label": "Headline 1: P vs NP Hardness Cliff (3-SAT & (2+p)-SAT)",
+      "script": "src/headline1_p_vs_np_sat_holonomy.mjs",
+      "mode": "referee",
+      "passed": true,
+      "verdict": "PROMOTED_TRACK_1",
+      "configHash": "270064051d107614",
+      "minAblationDrop": 0.2054,
+      "controlsChecked": true,
+      "elapsedSec": 17.06
+    },
+    {
+      "id": "headline2",
+      "label": "Headline 2: QEC Under Coherent SU(2) Drift (Surface & Steane)",
+      "script": "src/headline2_qec_coherent_su2_holonomy.mjs",
+      "mode": "referee",
+      "passed": true,
+      "verdict": "PROMOTED_TRACK_1",
+      "configHash": "270064051d107614",
+      "minAblationDrop": 0.1834,
+      "controlsChecked": true,
+      "elapsedSec": 6.58
     }
   ]
 }

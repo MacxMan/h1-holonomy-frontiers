@@ -74,6 +74,20 @@ const CAMPAIGNS = [
     extraArgs: [`--mode=${frontierMode}`],
     expectedMode: frontierMode,
   },
+  {
+    id: "headline1",
+    label: "Headline 1: P vs NP Hardness Cliff (3-SAT & (2+p)-SAT)",
+    script: "src/headline1_p_vs_np_sat_holonomy.mjs",
+    extraArgs: [`--mode=${frontierMode}`],
+    expectedMode: frontierMode,
+  },
+  {
+    id: "headline2",
+    label: "Headline 2: QEC Under Coherent SU(2) Drift (Surface & Steane)",
+    script: "src/headline2_qec_coherent_su2_holonomy.mjs",
+    extraArgs: [`--mode=${frontierMode}`],
+    expectedMode: frontierMode,
+  },
 ];
 
 function extractReceipt(stdout) {
