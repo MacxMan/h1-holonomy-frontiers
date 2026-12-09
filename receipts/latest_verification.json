@@ -1,0 +1,98 @@
+{
+  "author": "macxman",
+  "nodeVersion": "v22.23.5",
+  "frontierMode": "referee",
+  "verifiedAtUtc": "2026-12-09T18:54:37.615Z",
+  "totalCampaigns": 7,
+  "passedCampaigns": 7,
+  "frontierConfigHash": "270064051d107614",
+  "frontierHashConsistent": true,
+  "totalElapsedSec": 37.23,
+  "allPassed": true,
+  "campaigns": [
+    {
+      "id": "rung2",
+      "label": "Campaign 0: Rung 2 Escalation (Z2 Signed Frustration)",
+      "script": "src/prove_rung2_eshelby.mjs",
+      "mode": "standard",
+      "passed": true,
+      "verdict": "PROMOTED_TRACK_1",
+      "configHash": null,
+      "minAblationDrop": 0.0724,
+      "controlsChecked": true,
+      "elapsedSec": 37.23
+    },
+    {
+      "id": "frontier1",
+      "label": "Frontier 1: Rung 1 x Rung 2 (Non-Reciprocal Frustration)",
+      "script": "src/frontier1_nonreciprocal_frustration.mjs",
+      "mode": "referee",
+      "passed": true,
+      "verdict": "PROMOTED_TRACK_1",
+      "configHash": "270064051d107614",
+      "minAblationDrop": 0.1001,
+      "controlsChecked": true,
+      "elapsedSec": 13.3
+    },
+    {
+      "id": "frontier2",
+      "label": "Frontier 2: Rung 1 x Rung 3 (Non-Hermitian U(1) Holonomy)",
+      "script": "src/frontier2_nonhermitian_u1_holonomy.mjs",
+      "mode": "referee",
+      "passed": true,
+      "verdict": "PROMOTED_TRACK_1",
+      "configHash": "270064051d107614",
+      "minAblationDrop": 0.2331,
+      "controlsChecked": true,
+      "elapsedSec": 13.16
+    },
+    {
+      "id": "frontier3",
+      "label": "Frontier 3: Rung 1 x Rung 4 (Non-Hermitian SU(2) Holonomy)",
+      "script": "src/frontier3_nonhermitian_su2_holonomy.mjs",
+      "mode": "referee",
+      "passed": true,
+      "verdict": "PROMOTED_TRACK_1",
+      "configHash": "270064051d107614",
+      "minAblationDrop": 0.1015,
+      "controlsChecked": true,
+      "elapsedSec": 12.72
+    },
+    {
+      "id": "frontier4",
+      "label": "Frontier 4: Rung 2 x Rung 3 (Frustrated U(1) Holonomy)",
+      "script": "src/frontier4_frustrated_u1_holonomy.mjs",
+      "mode": "referee",
+      "passed": true,
+      "verdict": "PROMOTED_TRACK_1",
+      "configHash": "270064051d107614",
+      "minAblationDrop": 0.2792,
+      "controlsChecked": true,
+      "elapsedSec": 11.63
+    },
+    {
+      "id": "frontier5",
+      "label": "Frontier 5: Rung 2 x Rung 4 (Frustrated SU(2) Holonomy)",
+      "script": "src/frontier5_frustrated_su2_holonomy.mjs",
+      "mode": "referee",
+      "passed": true,
+      "verdict": "PROMOTED_TRACK_1",
+      "configHash": "270064051d107614",
+      "minAblationDrop": 0.0809,
+      "controlsChecked": true,
+      "elapsedSec": 11.96
+    },
+    {
+      "id": "frontier6",
+      "label": "Frontier 6: The Outer Wall (Spacetime & Minimax Holonomy)",
+      "script": "src/frontier6_outer_wall_spacetime_holonomy.mjs",
+      "mode": "referee",
+      "passed": true,
+      "verdict": "PROMOTED_TRACK_1",
+      "configHash": "270064051d107614",
+      "minAblationDrop": 0.1282,
+      "controlsChecked": true,
+      "elapsedSec": 11.53
+    }
+  ]
+}

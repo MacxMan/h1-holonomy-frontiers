@@ -1,0 +1,38 @@
+{
+  "name": "h1-holonomy-frontiers",
+  "version": "1.0.0",
+  "description": "Zero-dependency referee-audited discovery suite for the complete H1-Holonomy Ladder (Rung 2 Escalation, Frontiers 1-5 static gauge/non-Hermitian collisions, and Frontier 6 spacetime/minimax outer wall).",
+  "type": "module",
+  "author": "macxman",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MacxMan/h1-holonomy-frontiers.git"
+  },
+  "keywords": [
+    "holonomy",
+    "cohomology",
+    "non-hermitian",
+    "yang-mills",
+    "floquet",
+    "frustration",
+    "topological-insulators",
+    "adversarial-minimax",
+    "reproducible-research"
+  ],
+  "scripts": {
+    "test": "node scripts/run_all.mjs",
+    "verify:all": "node scripts/run_all.mjs",
+    "verify:quick": "node scripts/run_all.mjs --mode=standard",
+    "rung2": "node src/prove_rung2_eshelby.mjs",
+    "frontier1": "node src/frontier1_nonreciprocal_frustration.mjs --mode=referee",
+    "frontier2": "node src/frontier2_nonhermitian_u1_holonomy.mjs --mode=referee",
+    "frontier3": "node src/frontier3_nonhermitian_su2_holonomy.mjs --mode=referee",
+    "frontier4": "node src/frontier4_frustrated_u1_holonomy.mjs --mode=referee",
+    "frontier5": "node src/frontier5_frustrated_su2_holonomy.mjs --mode=referee",
+    "frontier6": "node src/frontier6_outer_wall_spacetime_holonomy.mjs --mode=referee"
+  }
+}

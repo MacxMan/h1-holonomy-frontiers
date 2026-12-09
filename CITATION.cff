@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark suite, please cite it as below."
+title: "H1-Holonomy Ladder & Outer Wall: Zero-Dependency Referee Frontier Suite"
+type: software
+authors:
+  - alias: "macxman"
+version: "1.0.0"
+date-released: "2026-12-09"
+license: MIT
+keywords:
+  - holonomy
+  - non-hermitian physics
+  - gauge frustration
+  - yang-mills parallel transport
+  - floquet spacetime holonomy
+  - minimax adversarial auditing
