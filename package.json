@@ -1,7 +1,7 @@
 {
   "name": "h1-holonomy-frontiers",
   "version": "1.0.0",
-  "description": "Zero-dependency referee-audited discovery suite for the H1-Holonomy Ladder (Rung 2, Frontiers 1-6) and three Headline Arenas (3-SAT hardness cliff, QEC coherent SU(2) drift, and systemic power-grid & interbank cascades).",
+  "description": "Zero-dependency referee-audited discovery suite spanning 16 verified campaigns: the H1-Holonomy Ladder (Rung 2, Frontiers 1-6), nine Headline Arenas (SAT, QEC 1-body & 2-form crosstalk + hardware CSV bridge, real IEEE 14/30/39 power grids & Yeast/E.coli TRNs, bipartite H1(B), 2-simplex H2, non-Abelian causal monodromy, and SO(4) neural grokking/attention), plus a 5-theorem LaTeX preprint.",
   "type": "module",
   "author": "macxman",
   "license": "MIT",
@@ -20,9 +20,16 @@
     "floquet",
     "frustration",
     "quantum-error-correction",
+    "crosstalk-2form",
     "sat-solver",
     "systemic-risk",
-    "power-grid-cascades",
+    "ieee-power-grids",
+    "gene-regulatory-networks",
+    "neural-grokking",
+    "bipartite-hypergraphs",
+    "simplicial-homology",
+    "causal-monodromy",
+    "directed-homotopy",
     "reproducible-research"
   ],
   "scripts": {
@@ -38,6 +45,12 @@
     "frontier6": "node src/frontier6_outer_wall_spacetime_holonomy.mjs --mode=referee",
     "headline1": "node src/headline1_p_vs_np_sat_holonomy.mjs --mode=referee",
     "headline2": "node src/headline2_qec_coherent_su2_holonomy.mjs --mode=referee",
-    "headline3": "node src/headline3_systemic_cascade_holonomy.mjs --mode=referee"
+    "headline3": "node src/headline3_systemic_cascade_holonomy.mjs --mode=referee",
+    "headline4": "node src/headline4_bipartite_hypergraph_holonomy.mjs --mode=referee",
+    "headline5": "node src/headline5_higher_order_h2_simplicial_holonomy.mjs --mode=referee",
+    "headline6": "node src/headline6_hysteretic_path_order_monodromy.mjs --mode=referee",
+    "headline7": "node src/headline7_qec_2form_crosstalk_holonomy.mjs --mode=referee",
+    "headline8": "node src/headline8_neural_transport_holonomy.mjs --mode=referee",
+    "headline9": "node src/headline9_real_network_benchmarks.mjs --mode=referee"
   }
 }

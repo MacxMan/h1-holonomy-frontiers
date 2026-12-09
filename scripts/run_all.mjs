@@ -1,11 +1,11 @@
 #!/usr/bin/env node
 /**
- * Master zero-dependency verification runner for all 10 H1-Holonomy Frontier campaigns.
+ * Master zero-dependency verification runner for all 16 H1-to-Beyond-Homology Frontier campaigns.
  *
  * Usage:
- *   node scripts/run_all.mjs                  # Runs Rung 2 (standard) + Frontiers 1-6 + Headlines 1-3 (referee) in parallel
+ *   node scripts/run_all.mjs                  # Runs Rung 2 (standard) + Frontiers 1-6 + Headlines 1-9 (referee) in parallel
  *   node scripts/run_all.mjs --sequential     # Run campaigns one-by-one
- *   node scripts/run_all.mjs --mode=standard  # Faster preset for Frontiers 1-6 & Headlines 1-3
+ *   node scripts/run_all.mjs --mode=standard  # Faster preset for Frontiers 1-6 & Headlines 1-9
  *   node scripts/run_all.mjs --no-write       # Skip updating receipts/latest_verification.json
  */
 
@@ -92,6 +92,48 @@ const CAMPAIGNS = [
     id: "headline3",
     label: "Headline 3: Systemic Cascades (Power Grids & Interbank Clearing)",
     script: "src/headline3_systemic_cascade_holonomy.mjs",
+    extraArgs: [`--mode=${frontierMode}`],
+    expectedMode: frontierMode,
+  },
+  {
+    id: "headline4",
+    label: "Headline 4: Breaking Wall B (Bipartite Hypergraph H1 Lift)",
+    script: "src/headline4_bipartite_hypergraph_holonomy.mjs",
+    extraArgs: [`--mode=${frontierMode}`],
+    expectedMode: frontierMode,
+  },
+  {
+    id: "headline5",
+    label: "Headline 5: Breaking H1->H2 Barrier (2-Simplex Hypergraph Holonomy)",
+    script: "src/headline5_higher_order_h2_simplicial_holonomy.mjs",
+    extraArgs: [`--mode=${frontierMode}`],
+    expectedMode: frontierMode,
+  },
+  {
+    id: "headline6",
+    label: "Headline 6: Breaking Abelian Homology (Non-Abelian Causal Monodromy)",
+    script: "src/headline6_hysteretic_path_order_monodromy.mjs",
+    extraArgs: [`--mode=${frontierMode}`],
+    expectedMode: frontierMode,
+  },
+  {
+    id: "headline7",
+    label: "Headline 7: Breaking QEC Wall B (2-Form XX/YY Crosstalk & Hardware CSV Bridge)",
+    script: "src/headline7_qec_2form_crosstalk_holonomy.mjs",
+    extraArgs: [`--mode=${frontierMode}`],
+    expectedMode: frontierMode,
+  },
+  {
+    id: "headline8",
+    label: "Headline 8: Neural Internals (SO(4) Grokking & 3-Layer Attention Holonomy)",
+    script: "src/headline8_neural_transport_holonomy.mjs",
+    extraArgs: [`--mode=${frontierMode}`],
+    expectedMode: frontierMode,
+  },
+  {
+    id: "headline9",
+    label: "Headline 9: Real Published Networks (IEEE 14/30/39 Grids & Yeast/E.coli TRNs)",
+    script: "src/headline9_real_network_benchmarks.mjs",
     extraArgs: [`--mode=${frontierMode}`],
     expectedMode: frontierMode,
   },

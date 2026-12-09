@@ -2,12 +2,12 @@
   "author": "macxman",
   "nodeVersion": "v22.23.5",
   "frontierMode": "referee",
-  "verifiedAtUtc": "2026-12-09T19:45:03.648Z",
-  "totalCampaigns": 10,
-  "passedCampaigns": 10,
+  "verifiedAtUtc": "2026-12-09T21:12:30.979Z",
+  "totalCampaigns": 16,
+  "passedCampaigns": 16,
   "frontierConfigHash": "270064051d107614",
   "frontierHashConsistent": true,
-  "totalElapsedSec": 42.7,
+  "totalElapsedSec": 59.46,
   "allPassed": true,
   "campaigns": [
     {
@@ -20,7 +20,7 @@
       "configHash": null,
       "minAblationDrop": 0.0724,
       "controlsChecked": true,
-      "elapsedSec": 42.7
+      "elapsedSec": 59.46
     },
     {
       "id": "frontier1",
@@ -32,7 +32,7 @@
       "configHash": "270064051d107614",
       "minAblationDrop": 0.1001,
       "controlsChecked": true,
-      "elapsedSec": 18.48
+      "elapsedSec": 30.13
     },
     {
       "id": "frontier2",
@@ -44,7 +44,7 @@
       "configHash": "270064051d107614",
       "minAblationDrop": 0.2331,
       "controlsChecked": true,
-      "elapsedSec": 18.68
+      "elapsedSec": 29.97
     },
     {
       "id": "frontier3",
@@ -56,7 +56,7 @@
       "configHash": "270064051d107614",
       "minAblationDrop": 0.1015,
       "controlsChecked": true,
-      "elapsedSec": 18.07
+      "elapsedSec": 29.47
     },
     {
       "id": "frontier4",
@@ -68,7 +68,7 @@
       "configHash": "270064051d107614",
       "minAblationDrop": 0.2792,
       "controlsChecked": true,
-      "elapsedSec": 15.86
+      "elapsedSec": 25.76
     },
     {
       "id": "frontier5",
@@ -80,7 +80,7 @@
       "configHash": "270064051d107614",
       "minAblationDrop": 0.0809,
       "controlsChecked": true,
-      "elapsedSec": 17.03
+      "elapsedSec": 27.75
     },
     {
       "id": "frontier6",
@@ -92,7 +92,7 @@
       "configHash": "270064051d107614",
       "minAblationDrop": 0.1282,
       "controlsChecked": true,
-      "elapsedSec": 15.52
+      "elapsedSec": 25.56
     },
     {
       "id": "headline1",
@@ -104,7 +104,7 @@
       "configHash": "270064051d107614",
       "minAblationDrop": 0.2054,
       "controlsChecked": true,
-      "elapsedSec": 19.73
+      "elapsedSec": 31.28
     },
     {
       "id": "headline2",
@@ -116,7 +116,7 @@
       "configHash": "270064051d107614",
       "minAblationDrop": 0.1834,
       "controlsChecked": true,
-      "elapsedSec": 6.92
+      "elapsedSec": 10.95
     },
     {
       "id": "headline3",
@@ -128,7 +128,79 @@
       "configHash": "270064051d107614",
       "minAblationDrop": 0.2904,
       "controlsChecked": true,
-      "elapsedSec": 18.35
+      "elapsedSec": 29.05
+    },
+    {
+      "id": "headline4",
+      "label": "Headline 4: Breaking Wall B (Bipartite Hypergraph H1 Lift)",
+      "script": "src/headline4_bipartite_hypergraph_holonomy.mjs",
+      "mode": "referee",
+      "passed": true,
+      "verdict": "PROMOTED_TRACK_1",
+      "configHash": "270064051d107614",
+      "minAblationDrop": 0.2625,
+      "controlsChecked": true,
+      "elapsedSec": 25.25
+    },
+    {
+      "id": "headline5",
+      "label": "Headline 5: Breaking H1->H2 Barrier (2-Simplex Hypergraph Holonomy)",
+      "script": "src/headline5_higher_order_h2_simplicial_holonomy.mjs",
+      "mode": "referee",
+      "passed": true,
+      "verdict": "PROMOTED_TRACK_1",
+      "configHash": "270064051d107614",
+      "minAblationDrop": 0.3833,
+      "controlsChecked": true,
+      "elapsedSec": 25.12
+    },
+    {
+      "id": "headline6",
+      "label": "Headline 6: Breaking Abelian Homology (Non-Abelian Causal Monodromy)",
+      "script": "src/headline6_hysteretic_path_order_monodromy.mjs",
+      "mode": "referee",
+      "passed": true,
+      "verdict": "PROMOTED_TRACK_1",
+      "configHash": "270064051d107614",
+      "minAblationDrop": 0.3164,
+      "controlsChecked": true,
+      "elapsedSec": 22.82
+    },
+    {
+      "id": "headline7",
+      "label": "Headline 7: Breaking QEC Wall B (2-Form XX/YY Crosstalk & Hardware CSV Bridge)",
+      "script": "src/headline7_qec_2form_crosstalk_holonomy.mjs",
+      "mode": "referee",
+      "passed": true,
+      "verdict": "PROMOTED_TRACK_1",
+      "configHash": "270064051d107614",
+      "minAblationDrop": 0.43,
+      "controlsChecked": true,
+      "elapsedSec": 22.81
+    },
+    {
+      "id": "headline8",
+      "label": "Headline 8: Neural Internals (SO(4) Grokking & 3-Layer Attention Holonomy)",
+      "script": "src/headline8_neural_transport_holonomy.mjs",
+      "mode": "referee",
+      "passed": true,
+      "verdict": "PROMOTED_TRACK_1",
+      "configHash": "270064051d107614",
+      "minAblationDrop": 0.2902,
+      "controlsChecked": true,
+      "elapsedSec": 55.04
+    },
+    {
+      "id": "headline9",
+      "label": "Headline 9: Real Published Networks (IEEE 14/30/39 Grids & Yeast/E.coli TRNs)",
+      "script": "src/headline9_real_network_benchmarks.mjs",
+      "mode": "referee",
+      "passed": true,
+      "verdict": "PROMOTED_TRACK_1",
+      "configHash": "270064051d107614",
+      "minAblationDrop": 0.1477,
+      "controlsChecked": true,
+      "elapsedSec": 27
     }
   ]
 }

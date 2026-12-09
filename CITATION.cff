@@ -1,16 +1,25 @@
 cff-version: 1.2.0
-message: "If you use this software or benchmark suite, please cite it as below."
-title: "H1-Holonomy Ladder & Outer Wall: Zero-Dependency Referee Frontier Suite"
+message: "If you use this software, benchmark suite, or formal preprint, please cite it as below."
+title: "H1-Holonomy Ladder & Beyond: 16-Campaign Zero-Dependency Frozen-Referee Suite and Analytic Preprint"
 type: software
 authors:
   - alias: "macxman"
 version: "1.0.0"
 date-released: "2026-12-09"
 license: MIT
+repository-code: "https://github.com/MacxMan/h1-holonomy-frontiers"
 keywords:
   - holonomy
+  - cohomology
   - non-hermitian physics
   - gauge frustration
   - yang-mills parallel transport
   - floquet spacetime holonomy
-  - minimax adversarial auditing
+  - quantum error correction
+  - crosstalk 2-form holonomy
+  - ieee power grid cascades
+  - transcriptional regulatory networks
+  - neural grokking
+  - simplicial homology
+  - non-abelian causal monodromy
+  - reproducible research
